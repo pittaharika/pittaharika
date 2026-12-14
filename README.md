@@ -1,68 +1,147 @@
-<h1 align="center">Hey there! 👋 I'm Harika Pitta</h1>
+# 👋 Hey there! I'm Harika Pitta
 
-<p align="center">
-  <b>Full Stack Developer | MERN Stack Enthusiast | Curious Learner</b>
-</p>
+\<p align="center">   \<b>DevOps Engineer | AWS Cloud Enthusiast | Automation & CI/CD Learner\</b> \</p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pittaharika&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=pittaharika&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=pittaharika\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" /> \</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-Hi! I'm **Harika Pitta**, a passionate and enthusiastic full stack developer who enjoys building efficient and user-friendly web applications.
+Hi! I'm **Harika Pitta**, an aspiring **DevOps Engineer** passionate about Cloud Computing, Infrastructure Automation, and CI/CD practices.
 
-I'm currently exploring the MERN stack and building real-world projects to strengthen my skills and create impactful web applications.
+I'm a 2026 B.Tech graduate in Electronics and Communication Engineering from Sasi Institute of Technology and Engineering.
 
-I'm eager to connect with **like-minded developers**, **collaborate on open-source**, and **contribute meaningfully** to tech communities.
+I have hands-on project experience working with **AWS, Linux, Git, Docker, Kubernetes, Jenkins, Terraform, and Ansible**.
 
----
+I enjoy automating deployment workflows, managing cloud infrastructure, and exploring modern DevOps practices.
 
-## 💻 Tech Stack
+Currently, I'm strengthening my skills in:
 
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+- ☁️ AWS Cloud Services and Infrastructure Management
+- 🐳 Docker and Kubernetes
+- 🔄 CI/CD Pipeline Automation
+- 🏗️ Infrastructure as Code using Terraform
+- ⚙️ Configuration Management using Ansible
+- 🐍 Python and Bash Scripting
+- 🚀 GitOps and Continuous Deployment using Argo CD
 
----
-
-## 📫 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harika-pitta-196871280/)
-[![GitHub](https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pittaharika)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pittaharika638@gmail.com)
-
+I'm actively looking for opportunities as a **Junior DevOps Engineer / AWS Cloud Engineer** where I can apply my knowledge, learn from experienced professionals, and grow in the DevOps domain.
 
 ---
 
-## ✨ Thank You
+## 🛠️ Technical Skills
 
-<p align="center">
-  Thank you for taking the time to explore my GitHub profile!  
-  I'm always open to collaboration, learning, and connecting with developers.  
-
-</p>
+### ☁️ Cloud Platform
 
 
 
+**AWS Services:** EC2, S3, IAM, VPC, EBS, Lambda, CloudWatch, Route 53, ECR, EventBridge
 
-<!--
-**pittaharika/pittaharika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🐧 Operating Systems
 
-Here are some ideas to get you started:
+\
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+### 🔧 DevOps & Automation Tools
+
+
+
+
+
+
+
+
+
+\
+
+
+### 💻 Programming & Scripting
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Docker-Based CI/CD Pipeline Using GitHub Actions
+
+**Technologies:** Git, GitHub Actions, Node.js, Docker, GHCR
+
+- Created an automated CI/CD pipeline using GitHub Actions.
+- Configured automated application testing using Node.js 20 and 22.
+- Automated Docker image building and publishing to GitHub Container Registry.
+- Implemented image tagging using `latest` and Git commit SHA.
+
+🔗 [View Project on GitHub](https://github.com/pittaharika/actions-lab)
+
+### 2. Go Web Application Deployment on AWS EKS
+
+**Technologies:** AWS EKS, EC2, IAM, Docker, Kubernetes, Helm, Argo CD
+
+- Containerized a Go web application using Docker.
+- Deployed the application on Amazon EKS using Kubernetes Deployments and Services.
+- Configured NGINX Ingress Controller for external traffic routing.
+- Created Helm charts for application deployment management.
+- Explored GitOps-based deployment using Argo CD.
+
+🔗 [View Project on GitHub](https://github.com/pittaharika/go-web-app-devops)
+
+### 3. AWS Cloud Cost Optimization Using Python & Lambda
+
+**Technologies:** AWS EC2, EBS, Lambda, IAM, CloudWatch, EventBridge, Python, Boto3
+
+- Developed an automated AWS cost optimization solution using Python and Boto3.
+- Identified unused EBS snapshots through automated resource analysis.
+- Implemented cleanup logic to identify stale snapshots while protecting active resources.
+- Configured AWS Lambda with CloudWatch and EventBridge for scheduled execution.
+- Applied IAM roles and least-privilege permissions for secure resource management.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=pittaharika&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=pittaharika\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=pittaharika&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=pittaharika\&theme=tokyonight\&hide_border=true)" height="165" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pittaharika&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pittaharika\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🎓 Education
+
+**B.Tech – Electronics and Communication Engineering**
+
+Sasi Institute of Technology and Engineering
+
+2022 – 2026
+
+---
+
+## 📫 Connect With Me
+
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/harika-pitta-196871280/](https://www.linkedin.com/in/harika-pitta-196871280/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/pittaharika](https://github.com/pittaharika)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-171515?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-171515?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:pittaharika638\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; ⭐ Thanks for visiting my GitHub profile!
+&#x20; \<br/>
+&#x20; Always learning, building, automating, and exploring new technologies. 🚀
+\</p>
+
